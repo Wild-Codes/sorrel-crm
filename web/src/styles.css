@@ -1,0 +1,275 @@
+:root {
+  --bg: #f4f5f7;
+  --surface: #fff;
+  --border: #dde1e6;
+  --text: #1c2630;
+  --muted: #64707d;
+  --accent: #2f6b4f;
+  --accent-soft: #e4efe8;
+  --danger: #b3261e;
+  font-size: 15px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  line-height: 1.45;
+}
+
+h1 {
+  font-size: 1.4rem;
+}
+
+h2 {
+  font-size: 1rem;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:not(.button):hover {
+  text-decoration: underline;
+}
+
+input,
+select,
+textarea,
+.button {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.button {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.button-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+
+.muted,
+dt,
+thead th,
+.form label {
+  color: var(--muted);
+}
+
+.error {
+  color: var(--danger);
+}
+
+/* Layout: elements have no margins, the spacing comes from the gaps of these containers. */
+
+.page,
+.panel,
+.stack,
+.form,
+.column {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.grow {
+  flex: 1;
+}
+
+.topbar {
+  gap: 1.25rem;
+  padding: 0.6rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.brand {
+  color: var(--text);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.topbar nav a {
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.topbar nav a.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.page {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.panel {
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.narrow {
+  max-width: 480px;
+}
+
+/* Shared pieces */
+
+.badge {
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: #e8ebef;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-won {
+  background: #dcefe3;
+  color: #1f5a3d;
+}
+
+.badge-lost {
+  background: #f6dedc;
+  color: #8f1d17;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.35rem 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+thead th {
+  font-size: 0.9rem;
+}
+
+tfoot th {
+  border-bottom: 0;
+}
+
+.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.form label {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.form .button {
+  justify-self: start;
+}
+
+/* Pages */
+
+.board {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(230px, 1fr);
+  align-items: start;
+  gap: 1rem;
+  overflow-x: auto;
+}
+
+.column {
+  padding: 0.75rem;
+  border-radius: 8px;
+  background: #e9ecf0;
+}
+
+.card {
+  display: grid;
+  gap: 0.3rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+.card .facts {
+  font-size: 0.9rem;
+}
+
+.deal-layout,
+.figures {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: start;
+  gap: 1rem;
+}
+
+.figures {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.figures strong,
+.deal-amount {
+  font-size: 1.5rem;
+}
+
+.timeline {
+  padding: 0;
+  list-style: none;
+}
+
+.timeline li {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--border);
+}

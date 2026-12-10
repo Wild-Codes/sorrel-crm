@@ -29,6 +29,14 @@ Then open http://127.0.0.1:4310 in a browser.
 
 On the first start the API creates the database and loads the demo data.
 
+### Without installing anything: GitHub Codespaces
+
+You can also run the project in your browser, on a virtual machine from GitHub. On the
+repository page click **Code**, then **Codespaces**, then **Create codespace on main**. The
+codespace comes with Node 22 and runs `npm install` for you. When it is ready, run
+`npm run dev` in its terminal: the web app opens in a new browser tab. You need a GitHub
+account; personal accounts get some free Codespaces usage every month.
+
 ## Scripts
 
 Run them from the repository root.
@@ -48,6 +56,7 @@ Run them from the repository root.
 
 ```
 sorrel-crm/
+├── .devcontainer/          GitHub Codespaces setup
 ├── package.json            npm workspaces and the root scripts
 ├── scripts/                check-node.mjs
 ├── server/

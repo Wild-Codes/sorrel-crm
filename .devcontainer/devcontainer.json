@@ -1,0 +1,16 @@
+{
+  "name": "Sorrel CRM",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "npm install",
+  "containerEnv": {
+    "__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS": ".app.github.dev"
+  },
+  "forwardPorts": [4310],
+  "portsAttributes": {
+    "4310": { "label": "Sorrel CRM", "onAutoForward": "openBrowser" },
+    "4311": { "label": "API", "onAutoForward": "silent" }
+  },
+  "customizations": {
+    "codespaces": { "openFiles": ["TASK.md"] }
+  }
+}

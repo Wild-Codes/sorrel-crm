@@ -5,7 +5,6 @@
   "containerEnv": {
     "__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS": ".app.github.dev"
   },
-  "forwardPorts": [4310],
   "portsAttributes": {
     "4310": { "label": "Sorrel CRM", "onAutoForward": "openBrowser" },
     "4311": { "label": "API", "onAutoForward": "silent" }

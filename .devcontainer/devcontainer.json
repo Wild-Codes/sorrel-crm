@@ -6,8 +6,8 @@
     "__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS": ".app.github.dev"
   },
   "portsAttributes": {
-    "4310": { "label": "Sorrel CRM", "onAutoForward": "openBrowser" },
-    "4311": { "label": "API", "onAutoForward": "silent" }
+    "4310": { "label": "Sorrel CRM", "onAutoForward": "notify" },
+    "4311": { "label": "API", "onAutoForward": "ignore" }
   },
   "customizations": {
     "codespaces": { "openFiles": ["TASK.md"] }

@@ -34,8 +34,10 @@ On the first start the API creates the database and loads the demo data.
 You can also run the project in your browser, on a virtual machine from GitHub. On the
 repository page click **Code**, then **Codespaces**, then **Create codespace on main**. The
 codespace comes with Node 22 and runs `npm install` for you. When it is ready, run
-`npm run dev` in its terminal: the web app opens in a new browser tab. You need a GitHub
-account; personal accounts get some free Codespaces usage every month.
+`npm run dev` in its terminal and click **Open in Browser** in the notification that appears.
+If you miss it, open the **Ports** tab next to the terminal and click the globe icon of port
+4310. You need a GitHub account; personal accounts get some free Codespaces usage every
+month.
 
 ## Scripts
 
